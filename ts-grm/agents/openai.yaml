@@ -1,0 +1,4 @@
+interface:
+  display_name: "ts-grm"
+  short_description: "Build typed TypeScript data access with ts-grm"
+  default_prompt: "Use $ts-grm for TypeScript models, DTO views, typed SQL queries, and SQL client integration."
